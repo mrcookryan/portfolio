@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Sterling &amp; Stone</title>
+  <meta name="description" content="Request an appointment at Sterling &amp; Stone, 184 Grove Lane, New York. Studio hours, map, and a direct line to the book.">
+  <meta name="theme-color" content="#F4EFE8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <script src="assets/js/scripts.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="bar">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M16 3.5 27.5 16 16 28.5 4.5 16 16 3.5Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M16 9.5 22 16 16 22.5 10 16 16 9.5Z" fill="currentColor"/>
+        </svg>
+        <span>
+          <span class="logo__name">Sterling <em>&amp;</em> Stone</span>
+          <span class="logo__meta">Hair Atelier</span>
+        </span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="btn nav-reserve" href="#inquiry">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="mast" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="eyebrow">Appointments</p>
+        <h1 id="contact-title">Request a chair.</h1>
+        <p class="lede">Share a little about what you want. We reply by email within one business day with available times and a recommended service. For a same-week opening, call the studio.</p>
+      </div>
+    </section>
+
+    <div class="wrap contact-layout">
+      <form class="inquiry" id="inquiry" data-inquiry action="#inquiry" method="post" novalidate>
+        <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="full-name" type="text" autocomplete="name" required>
+            <p class="field__error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required inputmode="email">
+            <p class="field__error"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel">
+            <p class="field__error"></p>
+          </div>
+          <div class="field">
+            <label for="service">Service of interest</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <optgroup label="Haircuts">
+                <option value="signature-cut">The Signature Cut</option>
+                <option value="barber-cut">Precision Barber Cut</option>
+                <option value="refresh">The Refresh</option>
+                <option value="fringe">Fringe &amp; Shape</option>
+              </optgroup>
+              <optgroup label="Color services">
+                <option value="dimensional-color">Dimensional Color</option>
+                <option value="gloss">Gloss &amp; Tone</option>
+                <option value="highlights">Lived-in Highlights</option>
+                <option value="grey-blending">Grey Blending</option>
+              </optgroup>
+              <optgroup label="Beard grooming">
+                <option value="beard-sculpt">Beard Sculpt</option>
+                <option value="hot-towel-shave">Hot Towel Shave</option>
+                <option value="beard-cut-ritual">Beard &amp; Cut Ritual</option>
+              </optgroup>
+              <optgroup label="Styling">
+                <option value="blowout">Blowout &amp; Finish</option>
+                <option value="editorial-styling">Editorial Styling</option>
+                <option value="texture-style">Texture &amp; Treatment Style</option>
+              </optgroup>
+              <optgroup label="Special events">
+                <option value="wedding">Wedding &amp; Occasion</option>
+                <option value="bridal-party">Bridal Party Styling</option>
+                <option value="portrait">Portrait &amp; Photoshoot</option>
+              </optgroup>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+            <p class="field__error"></p>
+          </div>
+          <div class="field field--full">
+            <label for="preferred-day">Preferred day</label>
+            <input id="preferred-day" name="preferred-day" type="date" required>
+            <p class="field__error"></p>
+          </div>
+          <div class="field field--full">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" maxlength="800" placeholder="Hair length, a reference, or the occasion."></textarea>
+            <p class="field__error"></p>
+          </div>
+        </div>
+        <div class="stack-actions">
+          <button class="btn" type="submit">Request appointment</button>
+        </div>
+        <p class="fine">We use these details only to answer this request. Nothing is held until the studio confirms by email or phone.</p>
+      </form>
+
+      <aside class="details-card" aria-labelledby="visit-title">
+        <figure class="media">
+          <img src="assets/img/contact-chair.webp" width="960" height="1200" alt="An empty oak styling chair in warm limestone light, ready for an appointment." loading="lazy">
+        </figure>
+        <h2 id="visit-title">The studio</h2>
+        <address>
+          Sterling &amp; Stone<br>
+          184 Grove Lane, Second Floor<br>
+          New York, NY 10014
+        </address>
+        <p><a href="mailto:hello@sterlingandstone.com">hello@sterlingandstone.com</a></p>
+        <h3>Hours</h3>
+        <dl class="hours">
+          <div>
+            <dt>Tuesday – Friday</dt>
+            <dd>10 a.m. – 7 p.m.</dd>
+          </div>
+          <div>
+            <dt>Saturday</dt>
+            <dd>9 a.m. – 4 p.m.</dd>
+          </div>
+          <div>
+            <dt>Sunday &amp; Monday</dt>
+            <dd>Closed</dd>
+          </div>
+        </dl>
+        <p class="footer-label">Social</p>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+        <a class="phone-cta" href="tel:+12125550148">(212) 555-0148</a>
+        <p class="fine">Prefer to speak? The book is kept small, and a call is the fastest way into a same-week chair.</p>
+      </aside>
+    </div>
+
+    <section class="map-block" aria-labelledby="map-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Find the door</p>
+          <h2 id="map-title">Second floor, Grove Lane.</h2>
+          <p class="lede">The entrance is the dark green door just past the corner florist. Ring for Sterling &amp; Stone and come up one flight. The map below marks the block.</p>
+        </div>
+        <figure class="map-frame">
+          <img src="assets/img/map-neighborhood.webp" width="1600" height="900" alt="Stylized map of the studio’s West Village block, with a single marker and no street labels." loading="lazy">
+          <figcaption><span class="map-pin" aria-hidden="true"></span> 184 Grove Lane, Second Floor, New York</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="index.html">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M16 3.5 27.5 16 16 28.5 4.5 16 16 3.5Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M16 9.5 22 16 16 22.5 10 16 16 9.5Z" fill="currentColor"/>
+          </svg>
+          <span>
+            <span class="logo__name">Sterling <em>&amp;</em> Stone</span>
+            <span class="logo__meta">Hair Atelier</span>
+          </span>
+        </a>
+        <p>Luxury hair studio and modern barber on Grove Lane. Cuts, color, and grooming by appointment.</p>
+      </div>
+      <div>
+        <p class="footer-label">Visit</p>
+        <address>
+          184 Grove Lane, Second Floor<br>
+          New York, NY 10014<br>
+          <a href="tel:+12125550148">(212) 555-0148</a>
+        </address>
+      </div>
+      <div>
+        <p class="footer-label">Hours</p>
+        <p>Tuesday – Friday, 10 a.m. – 7 p.m.<br>Saturday, 9 a.m. – 4 p.m.<br>Sunday &amp; Monday, closed</p>
+      </div>
+      <div>
+        <p class="footer-label">Explore</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-legal">
+      <span>&copy; <script>document.write(new Date().getFullYear());</script> Sterling &amp; Stone</span>
+      <span>Site by Ryan Cook</span>
+    </div>
+  </footer>
+</body>
+</html>

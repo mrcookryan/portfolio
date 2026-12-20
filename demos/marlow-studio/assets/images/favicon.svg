@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Marlow Studio">
+  <rect width="64" height="64" rx="14" fill="#1a3664"/>
+  <path fill="#ffffff" d="M12 48V16h8.2l11.8 18.2L43.8 16H52v32h-7.2V28.4L32.2 46h-.4L19.2 28.4V48H12z"/>
+  <rect x="0" y="56" width="64" height="8" fill="#87c540"/>
+</svg>
